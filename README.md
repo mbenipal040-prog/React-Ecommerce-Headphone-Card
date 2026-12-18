@@ -1,16 +1,67 @@
-# React + Vite
+🛍️ React E-commerce Product Card
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and visually appealing E-commerce Product Card UI built using React. This project showcases a stylish product display with product details, pricing, ratings, discount badges, and interactive UI elements.
 
-Currently, two official plugins are available:
+✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 🖼️ Attractive product image display
+- 🏷️ Bestseller and discount badges
+- 💰 Product price with discounted price
+- ⭐ Product ratings and reviews
+- ❤️ Wishlist button
+- 🔗 Share product option
+- ➕➖ Quantity selector
+- 📦 Stock availability status
+- 🚚 Free shipping information
+- 🎨 Clean and responsive UI
 
-## React Compiler
+🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- React Hooks
 
-## Expanding the ESLint configuration
+📸 Project Preview
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The project displays a modern product card featuring Bluetooth headphones with product information and interactive controls.
+
+🚀 Getting Started
+
+Follow these steps to run the project locally.
+
+1. Clone the repository
+
+git clone YOUR_REPOSITORY_URL
+
+2. Navigate to the project folder
+
+cd React-Ecommerce-Product-Card
+
+3. Install dependencies
+
+npm install
+
+4. Start the development server
+
+npm run dev
+
+🎯 Learning Outcomes
+
+- Understanding React component structure
+- Working with React Hooks
+- Handling click events
+- Managing component state
+- Creating reusable UI elements
+- Designing responsive layouts
+
+👩‍💻 Author
+
+mandeep Kaur
+
+GitHub: "@mbenipal040_prog" (https://github.com/mbenipal040_prog)
+
+---
+
+⭐ If you like this project, don't forget to give it a star!
